@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "file": "2026-12-afterimage-illusion.mp4",
+  "sha256": "da2731c8e3020754863f43d6315561638fe76bb4b538c083915eb80ecd686dbd",
+  "bytes": 28971702,
+  "production": "2026-12-afterimage-illusion",
+  "added": "2026-12-09"
+ },
+ {
+  "file": "2026-12-afterimage-illusion_cover.jpg",
+  "sha256": "39658e836ef596f94b040556bcff038079ffd2bdc14fd6e6022d68885076cd32",
+  "bytes": 389316,
+  "production": "2026-12-afterimage-illusion",
+  "added": "2026-12-09"
+ }
+]
